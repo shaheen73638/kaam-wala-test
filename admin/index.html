@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <base href="/kaam-wala-test/admin/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Kaam Wala">
+  <meta name="theme-color" content="#0B5D3B">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Kaam Wala">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <title>Kaam Wala Admin</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    body { margin: 0; background: #0B5D3B; }
+    #splash { position: fixed; inset: 0; display: flex; flex-direction: column; gap: 24px;
+      align-items: center; justify-content: center; color: #fff; font: 700 32px sans-serif; }
+    #splash i { width: 40px; height: 40px; border: 5px solid #ffffff44; border-top-color: #fff;
+      border-radius: 50%; animation: s 1s linear infinite; }
+    @keyframes s { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div id="splash">Kaam Wala<i></i></div>
+  <script>
+    addEventListener("flutter-first-frame", () => document.getElementById("splash")?.remove());
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
