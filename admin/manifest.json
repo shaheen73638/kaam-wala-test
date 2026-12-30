@@ -1,11 +1,11 @@
 {
-    "name": "Kaam Wala Admin",
-    "short_name": "Kaam Wala Admin",
+    "name": "Kaam Wala",
+    "short_name": "Kaam Wala",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0B5D3B",
     "theme_color": "#0B5D3B",
-    "description": "Kaam Wala Admin",
+    "description": "Kaam Wala",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
